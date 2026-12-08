@@ -1,0 +1,16 @@
+{
+  "name": "temperature-api",
+  "version": "1.0.0",
+  "description": "A tiny API that converts Celsius to Fahrenheit",
+  "main": "testapi.js",
+  "scripts": {
+    "start": "node testapi.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  },
+  "license": "MIT"
+}
